@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⌨️ takhti
+# تختی
 
 A fully functional **Vim-inspired terminal text editor** built in **C++** using **Gap Buffer**
 
