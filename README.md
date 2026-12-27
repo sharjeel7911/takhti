@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⌨️ shar
+# ⌨️ takhti
 
 A fully functional **Vim-inspired terminal text editor** built in **C++** using **Gap Buffer**
 
@@ -15,7 +15,7 @@ A fully functional **Vim-inspired terminal text editor** built in **C++** using 
 
 ## 📋 About
 
-**`shar`** is a lightweight, modal text editor running directly in your terminal — inspired by Vim's power and simplicity. Built entirely from scratch using **C++17**, it demonstrates advanced data structures (Gap Buffer), efficient text manipulation, and terminal handling at the systems level.
+**`takhti`** is a lightweight, modal text editor running directly in your terminal — inspired by Vim's power and simplicity. Built entirely from scratch using **C++17**, it demonstrates advanced data structures (Gap Buffer), efficient text manipulation, and terminal handling at the systems level.
 
 The editor implements three distinct modes (Normal, Insert, Command), a custom undo/redo system with grouped actions, and comprehensive file management — all without external UI libraries.
 
@@ -233,14 +233,14 @@ Commands can be prefixed with counts:
 
 ```bash
 # Clone or navigate to project directory in terminal
-cd shar
+cd takhti
 
 # Compile with provided Makefile
 make
 
 # Run the editor
-./shar                        # open blank editor
-./shar <filename>.<ext>       # open or create any file
+./takhti                        # open blank editor
+./takhti <filename>.<ext>       # open or create any file
 ```
 
 ### **Installation (Optional)**
@@ -300,7 +300,7 @@ If the editor doesn't respond to keys or display is corrupted:
 ## 📁 Project Structure
 
 ```
-shar/
+takhti/
 ├── src/
 │   ├── main.cpp                      			 # Entry point
 │   ├── editor.cpp / editor.h         			 # Core editor state & commands

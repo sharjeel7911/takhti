@@ -1,7 +1,7 @@
 # Variables
 CXX = g++
 CXXFLAGS = -std=c++17 -O3
-TARGET = shar
+TARGET = takhti
 INSTALL_DIR = /usr/local/bin
 
 # Default build rule
@@ -16,4 +16,4 @@ install: all
 
 # Clean up build binaries from project folder
 clean:
-	rm -f $(TARGET)	
+	rm -f $(TARGET)
